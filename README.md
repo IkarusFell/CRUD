@@ -110,23 +110,24 @@ Open http://127.0.0.1:8000/ in the browser.
 ## OUTPUT
 
 ### 1. Home Page
-<img width="840" height="546" alt="image" src="https://github.com/user-attachments/assets/043c3e8f-fa34-4e18-b053-cdfc715a1182" />
+<img width="837" height="540" alt="image" src="https://github.com/user-attachments/assets/d427a131-4432-4717-b5d7-2806f82b21d9" />
 
 
 ### 2. Create – Add Student
-<img width="845" height="667" alt="image" src="https://github.com/user-attachments/assets/21b9de35-7e69-45ba-ac11-7b094d96d066" />
+<img width="852" height="596" alt="image" src="https://github.com/user-attachments/assets/7312f658-14da-4ec0-b2ff-1146eb0dfdb2" />
 
 
 ### 3. Read – View Student Details
-<img width="842" height="672" alt="image" src="https://github.com/user-attachments/assets/1638fc58-e4bc-49d6-b505-96172fae9afa" />
+<img width="843" height="683" alt="image" src="https://github.com/user-attachments/assets/a74ed7ac-ba2a-42b8-9ca8-182b6e93d5f2" />
 
 
 ### 4. Update – Edit Student
-<img width="838" height="512" alt="image" src="https://github.com/user-attachments/assets/9ab0935c-fa23-4bb6-83c9-1a484d753f4f" />
+<img width="826" height="488" alt="image" src="https://github.com/user-attachments/assets/f7f207fe-f291-402a-bc03-dfdca09e467e" />
 
 
 ### 5. Delete – Remove Student
-![Uploading image.png…]()
+<img width="845" height="518" alt="image" src="https://github.com/user-attachments/assets/9c3e26e7-2e13-4e2a-a0aa-0b564820f1d4" />
+
 
 
 ## RESULT
